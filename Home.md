@@ -1,6 +1,6 @@
-Welcome to the SWE-Drexel.github.io wiki!
+Welcome to the SWE-Drexel website wiki!
 
-This Wiki is a way to document all the changes and code guides.
+This Wiki is a way to document all the changes and code guides. An entire documentation at one place for easy access. 
 
 # Guide:
 
